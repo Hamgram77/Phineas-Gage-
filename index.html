@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Phineas Gage's story, learn the major brain regions, and study with flashcards, quizzes, and matching.">
+  <title>Phineas Gage Study Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Phineas Gage Study Lab home"><span class="brand-mark" aria-hidden="true">PG</span><span>Study Lab</span></a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" aria-label="Primary navigation"><a href="#story">Story</a><a href="#brain">The brain</a><a href="#study">Study</a><a href="#sources">Sources</a></nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">A landmark case in neuroscience</p>
+        <h1>The accident that changed how we understand the mind.</h1>
+        <p class="hero-lede">In 1848, a railroad foreman survived an iron bar passing through his skull. His recovery gave doctors an extraordinary clue: different parts of the brain help shape different parts of who we are.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#story">Explore the story</a><a class="button button-secondary" href="#study">Start studying</a></div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Stylized profile showing the path of the tamping iron through the frontal lobe" role="img">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <svg viewBox="0 0 460 520" aria-hidden="true">
+          <path class="profile" d="M278 59c-77-7-148 43-172 117-14 44-6 92 11 133 8 19 14 39 8 58l-13 42c-5 16 7 32 24 32h55v52h141v-98c0-25 12-49 31-65 34-29 52-73 48-119-7-82-61-143-133-152Z"/>
+          <path class="brain" d="M246 99c-56-2-106 31-122 80-11 34-2 73 21 98 27 29 70 37 109 25 46-14 80-54 82-101 2-52-35-100-90-102Z"/>
+          <path class="frontal" d="M124 179c15-46 56-77 105-80l8 62-38 75-54 41c-23-25-32-64-21-98Z"/><circle class="impact" cx="180" cy="185" r="19"/><path class="iron" d="M93 398 235 73"/><path class="iron-tip" d="m228 85 7-12 1 14Z"/>
+        </svg>
+        <div class="visual-label label-frontal"><span></span>Frontal lobe</div><div class="visual-label label-iron"><span></span>Tamping iron</div><div class="fact-pill"><strong>13.25 lb</strong><span>iron bar</span></div>
+      </div>
+      <div class="hero-stats reveal" aria-label="Key facts"><div><strong>Sept. 13</strong><span>1848</span></div><div><strong>25 years</strong><span>old at the accident</span></div><div><strong>3 ft 7 in</strong><span>length of the iron</span></div><div><strong>12 years</strong><span>lived after the injury</span></div></div>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="section-heading reveal"><p class="eyebrow">The case, step by step</p><h2>Who was Phineas Gage?</h2><p>Gage was a capable, well-liked construction foreman helping prepare the track bed for the Rutland &amp; Burlington Railroad near Cavendish, Vermont.</p></div>
+      <div class="story-grid">
+        <article class="story-card story-card-feature reveal"><span class="card-kicker">The accident</span><h3>A spark. An explosion. An impossible survival.</h3><p>Gage was packing explosive powder into a hole with a custom tamping iron. The powder ignited, launching the iron upward through his left cheek, behind his left eye, through the front of his brain, and out of his skull.</p><p>He was briefly stunned, but soon spoke, walked with help, and rode to town. Physician John Martyn Harlow treated the open, penetrating brain injury.</p><div class="route-line" aria-label="Path of the injury"><span>Left cheek</span><i></i><span>Behind the eye</span><i></i><span>Frontal lobe</span><i></i><span>Top of skull</span></div></article>
+        <article class="story-card reveal"><span class="card-kicker">Physical effects</span><h3>His body kept functioning.</h3><ul class="check-list"><li>Weakness during recovery</li><li>Loss of vision in the left eye</li><li>Still able to speak and remember</li><li>Still able to walk, eat, and dress himself</li></ul></article>
+        <article class="story-card dark-card reveal"><span class="card-kicker">Behavioral effects</span><h3>But people said his personality changed.</h3><p>Harlow later described Gage as less patient, less dependable, more impulsive, and less respectful of social rules. Friends reportedly said he was “no longer Gage.”</p><p class="small-note">Modern historians warn that the most dramatic versions of his personality change are often exaggerated. His later work suggests meaningful recovery.</p></article>
+      </div>
+      <div class="timeline reveal" aria-label="Phineas Gage timeline">
+        <article><time>Before 1848</time><h3>Railroad foreman</h3><p>Known as responsible, efficient, and well liked.</p></article><article><time>1848</time><h3>The accident</h3><p>The iron damages the frontal region of his brain.</p></article><article><time>1849–1851</time><h3>Public exhibit</h3><p>He reportedly appears at Barnum’s American Museum in New York.</p></article><article><time>Early 1850s</time><h3>New Hampshire</h3><p>Works at a livery stable at the Dartmouth Inn.</p></article><article><time>c. 1852–1859</time><h3>Chile</h3><p>Drives a six-horse stagecoach on demanding routes.</p></article><article><time>1859–1860</time><h3>California</h3><p>Lives near family and works for farmers before seizures begin.</p></article><article><time>May 21, 1860</time><h3>Death</h3><p>Dies after a series of seizures, almost 12 years after the accident.</p></article>
+      </div>
+    </section>
+
+    <section class="section brain-section" id="brain">
+      <div class="section-heading reveal"><p class="eyebrow">Know the map</p><h2>Six major parts of the brain</h2><p>Select a colored region to connect its location with its main jobs. Real brain functions overlap and work together; these labels are a useful starting map.</p></div>
+      <div class="brain-explorer reveal">
+        <div class="brain-map-wrap">
+          <svg class="brain-map" viewBox="0 0 700 470" role="img" aria-labelledby="brain-map-title brain-map-desc"><title id="brain-map-title">Side view of major brain regions</title><desc id="brain-map-desc">Interactive diagram showing the frontal, parietal, temporal, and occipital lobes, cerebellum, and brain stem.</desc>
+            <g class="brain-region active" tabindex="0" role="button" data-region="frontal" aria-label="Frontal lobe"><path d="M93 231C74 164 104 91 181 58c46-20 91-17 128 2l-6 87-56 102-105 40c-23-12-41-31-49-58Z"/><text x="169" y="169">Frontal</text></g>
+            <g class="brain-region" tabindex="0" role="button" data-region="parietal" aria-label="Parietal lobe"><path d="M309 60c86-20 185 7 230 68l-37 114-116 26-139-19 56-102Z"/><text x="375" y="154">Parietal</text></g>
+            <g class="brain-region" tabindex="0" role="button" data-region="occipital" aria-label="Occipital lobe"><path d="M539 128c45 31 69 80 60 132-5 30-18 54-38 74l-77-33 18-59Z"/><text x="513" y="228">Occipital</text></g>
+            <g class="brain-region" tabindex="0" role="button" data-region="temporal" aria-label="Temporal lobe"><path d="M142 289l105-40 139 19 98 33c-28 69-92 102-176 93-78-9-137-45-166-105Z"/><text x="274" y="332">Temporal</text></g>
+            <g class="brain-region" tabindex="0" role="button" data-region="cerebellum" aria-label="Cerebellum"><path d="M484 301c49-5 99 14 112 50 15 42-33 79-91 72-44-5-73-30-69-65 3-28 20-52 48-57Z"/><text x="478" y="371">Cerebellum</text></g>
+            <g class="brain-region" tabindex="0" role="button" data-region="stem" aria-label="Brain stem"><path d="M413 359c24 1 48 15 54 38 7 26-7 47-2 72h-77c3-30-11-47-5-72 5-22 14-39 30-38Z"/><text x="352" y="446">Brain stem</text></g>
+          </svg><p class="diagram-note">Simplified side view — front of the head is on the left.</p>
+        </div>
+        <div class="region-panel" aria-live="polite"><span class="region-number" id="region-number">01</span><p class="card-kicker" id="region-location">Front of the brain</p><h3 id="region-title">Frontal lobe</h3><p id="region-description">Helps with planning, judgment, decision-making, self-control, movement, and aspects of personality. This is the region most associated with Gage’s injury.</p><div class="region-functions" id="region-functions"><span>Planning</span><span>Personality</span><span>Movement</span></div></div>
+      </div>
+    </section>
+
+    <section class="section ideas-section" id="ideas">
+      <div class="section-heading reveal"><p class="eyebrow">The big scientific debate</p><h2>One connected brain — with specialized regions</h2></div>
+      <div class="compare-grid">
+        <article class="idea-card reveal"><div class="idea-icon connected-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><p class="card-kicker">Whole-brain view</p><h3>Functions emerge from an interconnected system.</h3><p>“Whole brainers” emphasized that the brain works as a network. Damage to one place can disrupt other connected places and several regions may cooperate on one task.</p></article>
+        <article class="idea-card reveal"><div class="idea-icon local-icon" aria-hidden="true"><i></i></div><p class="card-kicker">Localization view</p><h3>Some regions make special contributions.</h3><p>Localizers argued that particular brain areas support particular functions. Gage’s case helped connect the frontal lobe with judgment, behavior, and personality.</p></article>
+        <article class="takeaway-card reveal"><span class="takeaway-mark">Today</span><div><h3>Both ideas contain part of the answer.</h3><p>The modern view combines specialization with networks: regions have important roles, but they constantly communicate. Phrenology — reading personality from bumps on the skull — was not scientifically valid.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section study-section" id="study">
+      <div class="section-heading reveal"><p class="eyebrow">Practice studio</p><h2>Turn reading into remembering.</h2><p>Choose a mode. Your progress stays on this device while the page is open.</p></div>
+      <div class="study-tabs" role="tablist" aria-label="Study modes"><button role="tab" aria-selected="true" aria-controls="flashcards-panel" id="flashcards-tab" data-tab="flashcards-panel"><span>01</span> Flashcards</button><button role="tab" aria-selected="false" aria-controls="quiz-panel" id="quiz-tab" data-tab="quiz-panel"><span>02</span> Multiple choice</button><button role="tab" aria-selected="false" aria-controls="matching-panel" id="matching-tab" data-tab="matching-panel"><span>03</span> Matching</button></div>
+      <section class="study-panel active" id="flashcards-panel" role="tabpanel" aria-labelledby="flashcards-tab"><div class="panel-topline"><p id="flashcard-progress">Card 1 of 16</p><button class="text-button" type="button" id="shuffle-cards">Shuffle cards</button></div><button class="flashcard" type="button" id="flashcard" aria-label="Flashcard. Select to reveal the answer."><span class="flashcard-face flashcard-front"><small>Question</small><strong id="flashcard-question"></strong><em>Select to reveal</em></span><span class="flashcard-face flashcard-back"><small>Answer</small><strong id="flashcard-answer"></strong><em>Select to hide</em></span></button><div class="card-controls"><button class="button button-secondary" type="button" id="prev-card">Previous</button><button class="button button-primary" type="button" id="next-card">Next card</button></div></section>
+      <section class="study-panel" id="quiz-panel" role="tabpanel" aria-labelledby="quiz-tab" hidden><div id="quiz-intro" class="quiz-intro"><p class="eyebrow">10 questions</p><h3>Ready for a knowledge check?</h3><p>Questions cover every topic from the study guide. You’ll get an explanation after each answer.</p><button class="button button-primary" type="button" id="start-quiz">Begin quiz</button></div><div id="quiz-game" hidden><div class="quiz-status"><span id="quiz-progress">Question 1 of 10</span><span id="quiz-score">0 correct</span></div><div class="progress-track"><i id="quiz-progress-bar"></i></div><fieldset class="quiz-question"><legend id="quiz-question"></legend><div class="answer-grid" id="quiz-options"></div></fieldset><div class="feedback" id="quiz-feedback" aria-live="polite" hidden></div><button class="button button-primary" type="button" id="next-question" hidden>Next question</button></div><div id="quiz-results" class="quiz-results" hidden></div></section>
+      <section class="study-panel" id="matching-panel" role="tabpanel" aria-labelledby="matching-tab" hidden><div class="matching-intro"><div><p class="eyebrow">How to play</p><h3>Select a term, then its matching description.</h3></div><button class="text-button" type="button" id="reset-matching">Reset game</button></div><p class="match-status" id="match-status" aria-live="polite">0 of 8 pairs matched</p><div class="matching-grid"><div id="match-terms" class="match-column" aria-label="Terms"></div><div id="match-definitions" class="match-column" aria-label="Definitions"></div></div><div class="match-complete" id="match-complete" hidden><span>Perfect match</span><h3>You connected every concept.</h3><button class="button button-primary" type="button" id="play-again">Play again</button></div></section>
+    </section>
+
+    <section class="section quick-review"><div class="quick-review-copy reveal"><p class="eyebrow">The 30-second review</p><h2>What should you remember?</h2></div><ol class="review-list reveal"><li><span>01</span><p><strong>Injury:</strong> A tamping iron caused an open, penetrating injury to Gage’s frontal lobe.</p></li><li><span>02</span><p><strong>Abilities:</strong> He could still walk, speak, remember, eat, and dress himself.</p></li><li><span>03</span><p><strong>Change:</strong> People reported changes in judgment, impulse control, and personality.</p></li><li><span>04</span><p><strong>Meaning:</strong> His case supported localization while also showing the brain’s capacity to adapt.</p></li><li><span>05</span><p><strong>Later life:</strong> He exhibited himself, worked at a New Hampshire stable, drove stagecoaches in Chile, and did farm work in California.</p></li></ol></section>
+    <section class="section sources-section" id="sources"><div><p class="eyebrow">Read further</p><h2>Sources &amp; accuracy note</h2></div><div><p>This site follows the supplied class study guide and adds context from medical-history sources. Details of Gage’s personality are based largely on reports written years after the accident, so careful historians separate the evidence from later exaggerations.</p><ul class="source-list"><li><a href="https://asklib.hms.harvard.edu/faq/153359" target="_blank" rel="noreferrer">Harvard Countway Library — Who was Phineas Gage?</a></li><li><a href="https://hms.harvard.edu/news/new-view-phineas-gage" target="_blank" rel="noreferrer">Harvard Medical School — A New View of Phineas Gage</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/8178168/" target="_blank" rel="noreferrer">Science / PubMed — The Return of Phineas Gage</a></li></ul></div></section>
+  </main>
+  <footer><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">PG</span><span>Study Lab</span></a><p>Built to make a remarkable case easier to understand — and remember.</p><a href="#top">Back to top</a></footer>
+</body>
+</html>
