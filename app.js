@@ -22,7 +22,10 @@ const flashcards=[
 ["What does the brain stem do?","It regulates vital automatic functions such as breathing and heart rate."],
 ["What did whole-brain thinkers believe?","The brain works as an interconnected system, so regions influence one another."],
 ["What did localizers believe?","Specific brain regions make special contributions to specific functions."],
-["What jobs did Gage have after leaving Boston?","He exhibited himself at Barnum’s museum, worked at a New Hampshire livery stable, drove stagecoaches in Chile, and did farm work in California."]]
+["What did Gage do at Barnum’s American Museum?","He reportedly exhibited himself and the tamping iron in New York."],
+["Where did Gage work with horses after the accident?","At the livery stable of the Dartmouth Inn in Hanover, New Hampshire."],
+["What job did Gage have in Chile?","He drove a six-horse stagecoach on demanding routes."],
+["What work did Gage do in California?","He worked for farmers around Santa Clara."]]
 
 const quizQuestions=[
 {q:"Which brain region was most directly affected by Gage’s injury?",options:["Frontal lobe","Occipital lobe","Cerebellum","Brain stem"],answer:0,explanation:"The tamping iron passed through the frontal region, which is important for planning, judgment, and behavior."},
@@ -33,11 +36,11 @@ const quizQuestions=[
 {q:"Which region helps coordinate balance and smooth movement?",options:["Cerebellum","Frontal lobe","Occipital lobe","Parietal lobe"],answer:0,explanation:"The cerebellum fine-tunes balance, posture, timing, and coordinated movement."},
 {q:"What did localizers argue?",options:["The skull’s shape reveals character","The brain has no separate regions","Specific areas support specific functions","Only the brain stem affects behavior"],answer:2,explanation:"Localizers connected particular brain areas with particular functions. That is different from phrenology, which was not scientifically valid."},
 {q:"What is the best modern summary of localization versus whole-brain thinking?",options:["Only localization is correct","Only whole-brain thinking is correct","Specialized regions work together in networks","Neither view has any evidence"],answer:2,explanation:"Modern neuroscience recognizes specialized contributions and widespread communication between regions."},
-{q:"Which was one of Gage’s later jobs?",options:["Ship captain in Boston","Stagecoach driver in Chile","Doctor in Vermont","Museum curator at Harvard"],answer:1,explanation:"He drove a demanding six-horse stagecoach route in Chile for several years, evidence of some recovery and adaptation."},
+{q:"Which list includes all four of Gage’s post-accident jobs?",options:["Museum exhibit, livery stable worker, Chilean stagecoach driver, California farm worker","Teacher, museum curator, train engineer, doctor","Sailor, blacksmith, hotel owner, farmer","Railroad foreman, doctor, stagecoach owner, museum curator"],answer:0,explanation:"Remember the sequence: Museum → Stable → Stagecoach → Farm."},
 {q:"Why is Gage’s story historically important?",options:["It proved people use only 10% of the brain","It showed personality is unrelated to the brain","It helped link the frontal lobe to behavior and personality","It proved phrenology was accurate"],answer:2,explanation:"The case became early evidence that injury to the frontal region could change judgment, social behavior, and personality."}]
 
 const matchPairs=[
-["Frontal lobe","Planning, judgment, impulse control, and personality"],["Parietal lobe","Touch, body position, and spatial awareness"],["Temporal lobe","Hearing, language, memory, and recognition"],["Occipital lobe","Visual processing"],["Cerebellum","Balance, coordination, and smooth movement"],["Brain stem","Breathing, heart rate, sleep, and alertness"],["Whole-brain view","Brain regions operate as an interconnected network"],["Localization","Particular regions make special contributions"]]
+["Frontal lobe","Planning, judgment, impulse control, and personality"],["Parietal lobe","Touch, body position, and spatial awareness"],["Temporal lobe","Hearing, language, memory, and recognition"],["Occipital lobe","Visual processing"],["Cerebellum","Balance, coordination, and smooth movement"],["Brain stem","Breathing, heart rate, sleep, and alertness"],["Whole-brain view","Brain regions operate as an interconnected network"],["Localization","Particular regions make special contributions"],["Barnum’s museum","Exhibited himself and the tamping iron in New York"],["New Hampshire stable","Cared for horses at the Dartmouth Inn"],["Chile","Drove a six-horse stagecoach"],["Santa Clara, California","Worked for farmers"]]
 
 const $=(selector,parent=document)=>parent.querySelector(selector)
 const $$=(selector,parent=document)=>[...parent.querySelectorAll(selector)]
@@ -45,7 +48,11 @@ const shuffle=items=>[...items].sort(()=>Math.random()-.5)
 
 const menuButton=$(".menu-button"),nav=$("#primary-nav")
 menuButton.addEventListener("click",()=>{const open=menuButton.getAttribute("aria-expanded")==="true";menuButton.setAttribute("aria-expanded",String(!open));nav.classList.toggle("open",!open)})
-$$("#primary-nav a").forEach(link=>link.addEventListener("click",()=>{nav.classList.remove("open");menuButton.setAttribute("aria-expanded","false")}))
+function setView(view,{scroll=true}={}){$$("[data-view-panel]").forEach(panel=>panel.hidden=panel.dataset.viewPanel!==view);$$(".view-tab").forEach(tab=>{const active=tab.dataset.view===view;tab.classList.toggle("active",active);tab.setAttribute("aria-pressed",String(active))});nav.classList.remove("open");menuButton.setAttribute("aria-expanded","false");history.replaceState(null,"",view==="home"?"#top":`#${view}`);if(scroll)window.scrollTo({top:0,behavior:"smooth"})}
+$$(".view-tab").forEach(tab=>tab.addEventListener("click",()=>setView(tab.dataset.view)))
+$$("[data-open-view]").forEach(control=>control.addEventListener("click",event=>{event.preventDefault();setView(control.dataset.openView)}))
+const initialView=location.hash.replace("#","")
+if(["story","brain","jobs","study","sources"].includes(initialView))setView(initialView,{scroll:false})
 
 function showRegion(key){const region=brainRegions[key];$("#region-number").textContent=region.number;$("#region-location").textContent=region.location;$("#region-title").textContent=region.title;$("#region-description").textContent=region.description;$("#region-functions").innerHTML=region.functions.map(item=>`<span>${item}</span>`).join("");$$(".brain-region").forEach(node=>node.classList.toggle("active",node.dataset.region===key))}
 $$(".brain-region").forEach(region=>{region.addEventListener("click",()=>showRegion(region.dataset.region));region.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();showRegion(region.dataset.region)}})})
